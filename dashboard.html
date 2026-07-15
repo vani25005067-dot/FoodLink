@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+<div class="logo">
+🍱 FoodLink
+</div>
+
+<ul>
+
+<li><a href="/">Home</a></li>
+
+<li><a href="/donate">Donate</a></li>
+
+<li><a href="/donations">View Donations</a></li>
+
+<li><a href="/profile">My Profile</a></li>
+
+<li><a href="/logout">Logout</a></li>
+
+</ul>
+
+</nav>
+
+<!-- ================= DASHBOARD ================= -->
+
+<section class="dashboard">
+
+<h1>
+
+Welcome {{ name }} 👋
+
+</h1>
+
+<p>
+
+Thank you for helping reduce food waste.
+
+Choose an option below.
+
+</p>
+
+<div class="dashboard-cards">
+
+<div class="dashboard-card">
+
+<div class="icon">
+
+🍱
+
+</div>
+
+<h2>
+
+Donate Food
+
+</h2>
+
+<p>
+
+Share extra food with NGOs.
+
+</p>
+
+<a href="/donate">
+
+<button>
+
+Donate
+
+</button>
+
+</a>
+
+</div>
+
+<div class="dashboard-card">
+
+<div class="icon">
+
+📋
+
+</div>
+
+<h2>
+
+View Donations
+
+</h2>
+
+<p>
+
+Browse available food.
+
+</p>
+
+<a href="/donations">
+
+<button>
+
+View
+
+</button>
+
+</a>
+
+</div>
+
+<div class="dashboard-card">
+
+<div class="icon">
+
+👤
+
+</div>
+
+<h2>
+
+My Profile
+
+</h2>
+
+<p>
+
+View your account details.
+
+</p>
+
+<a href="/profile">
+
+<button>
+
+Profile
+
+</button>
+
+</a>
+
+</div>
+
+<div class="dashboard-card">
+
+<div class="icon">
+
+📊
+
+</div>
+
+<h2>
+
+Admin Dashboard
+
+</h2>
+
+<p>
+
+View project statistics.
+
+</p>
+
+<a href="/admin">
+
+<button>
+
+Admin
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 FoodLink | Together We Can Reduce Food Waste ❤️
+
+</p>
+
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Donations</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1>Available Donations</h1>
+
+<form method="GET">
+
+    <input type="text"
+           name="search"
+           placeholder="Search Food">
+
+    <button type="submit">Search</button>
+
+</form>
+
+<br>
+
+<table border="1">
+
+<tr>
+
+    <th>ID</th>
+    <th>Food Name</th>
+    <th>Quantity</th>
+    <th>Location</th>
+    <th>Status</th>
+    <th>Action</th>
+
+</tr>
+
+{% for donation in donations %}
+
+<tr>
+
+    <td>{{ donation[0] }}</td>
+    <td>{{ donation[1] }}</td>
+    <td>{{ donation[2] }}</td>
+    <td>{{ donation[3] }}</td>
+    <td>{{ donation[4] }}</td>
+
+    <td>
+
+    {% if donation[4] == "Available" %}
+
+        <a href="/claim/{{ donation[0] }}">
+            <button>Claim</button>
+        </a>
+
+    {% else %}
+
+        Already Claimed
+
+    {% endif %}
+
+    </td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">
+<button>Home</button>
+</a>
+
+</body>
+
+</html>

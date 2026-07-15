@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>Admin Dashboard</h1>
+
+<table border="1" cellpadding="10">
+
+<tr>
+    <th>Information</th>
+    <th>Count</th>
+</tr>
+
+<tr>
+    <td>Total Users</td>
+    <td>{{ total_users }}</td>
+</tr>
+
+<tr>
+    <td>Total Donations</td>
+    <td>{{ total_donations }}</td>
+</tr>
+
+<tr>
+    <td>Available Donations</td>
+    <td>{{ available }}</td>
+</tr>
+
+<tr>
+    <td>Claimed Donations</td>
+    <td>{{ claimed }}</td>
+</tr>
+
+</table>
+
+<br>
+
+<a href="/">
+    <button>Home</button>
+</a>
+
+</body>
+</html>

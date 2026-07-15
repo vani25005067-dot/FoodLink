@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🍱 FoodLink
+</div>
+
+<ul>
+
+<li><a href="/">Home</a></li>
+<li><a href="/register">Register</a></li>
+
+</ul>
+
+</nav>
+
+<div class="form-container">
+
+<form method="POST">
+
+<h1>Welcome Back 👋</h1>
+
+<p>Login to continue helping people.</p>
+
+<label>Email</label>
+
+<input type="email" name="email" placeholder="Enter Email" required>
+
+<label>Password</label>
+
+<input type="password" name="password" placeholder="Enter Password" required>
+
+<button type="submit">
+
+Login
+
+</button>
+
+<br><br>
+
+<p>
+
+Don't have an account?
+
+<a href="/register">
+
+Register Here
+
+</a>
+
+</p>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

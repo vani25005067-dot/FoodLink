@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Donate Food</title>
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>FoodLink - Food Donation and Distribution Management System</h1>
+<h1>Food Donation Form</h1>
+
+<form method="POST">
+
+    Food Name:<br>
+    <input type="text" name="food_name"><br><br>
+
+    Quantity:<br>
+    <input type="text" name="quantity"><br><br>
+
+    Location:<br>
+    <input type="text" name="location"><br><br>
+
+    <button type="submit">Donate</button>
+
+</form>
+
+</body>
+</html> 
